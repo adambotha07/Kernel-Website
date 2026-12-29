@@ -21,7 +21,7 @@ A reusable, static HTML/CSS/JavaScript foundation for small-business websites. C
 8. Test every link, form, phone/email link, layout breakpoint and keyboard interaction.
 9. Check contrast, image sizes, loading performance and mobile usability.
 10. Confirm the client owns and controls their domain. The client purchases and pays for it; Kernel ZA only configures it with authorised access.
-11. Keep the “Website by Kernel ZA” footer credit disclosed in the quote/scope and link it to https://za-web-spark.lovable.app only if that is still Kernel ZA's approved live domain. Otherwise update it to Kernel ZA's current domain before launch.
+11. Keep the “Website by Kernel ZA” footer credit disclosed in the quote/scope and link it to Kernel ZA's verified current website URL. Replace the placeholder in index.html before launch; do not publish the placeholder.
 
 ## Netlify
 This is a static site. Set the publish directory to this folder (or copy its contents to the repository root). Netlify detects the HTML form after deployment. The form redirects to `/thank-you/`.
